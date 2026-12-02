@@ -1,7 +1,6 @@
 {
-  "version": "1.5.2",
-  "url": "https://github.com/composrr/glidecue-releases/releases/download/v1.5.2/GlideCue-Setup-1.5.2.exe",
-  "urlMacos": "https://github.com/composrr/glidecue-releases/releases/download/v1.5.2/GlideCue-1.5.2.dmg",
-  "notes": "Trackpad scrolling is lighter: it still glides smoothly, but a swipe moves the text further.",
+  "version": "1.5.3",
+  "url": "https://github.com/composrr/glidecue-releases/releases/download/v1.5.3/GlideCue-Setup-1.5.3.exe",
+  "notes": "Bullet lists in the script editors line up: the dot sits on the first line of its text, and indented bullets keep even gaps.",
   "mandatory": false
 }
