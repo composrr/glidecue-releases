@@ -1,7 +1,6 @@
 {
-  "version": "1.5.3",
-  "url": "https://github.com/composrr/glidecue-releases/releases/download/v1.5.3/GlideCue-Setup-1.5.3.exe",
-  "urlMacos": "https://github.com/composrr/glidecue-releases/releases/download/v1.5.3/GlideCue-1.5.3.dmg",
-  "notes": "Bullet lists in the script editors line up: the dot sits on the first line of its text, and indented bullets keep even gaps. On a Mac, full screen on the prompter display now covers the menu bar and Dock.",
+  "version": "1.5.4",
+  "url": "https://github.com/composrr/glidecue-releases/releases/download/v1.5.4/GlideCue-Setup-1.5.4.exe",
+  "notes": "Ahead/behind is back (green up, red down, with the time). Tighter prompter spacing, the first line starts below a smaller clock, Edit opens where you are reading, and Helvetica sits straight on Windows.",
   "mandatory": false
 }
