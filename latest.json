@@ -1,7 +1,7 @@
 {
-  "version": "1.5.4",
-  "url": "https://github.com/composrr/glidecue-releases/releases/download/v1.5.4/GlideCue-Setup-1.5.4.exe",
-  "urlMacos": "https://github.com/composrr/glidecue-releases/releases/download/v1.5.4/GlideCue-1.5.4.dmg",
-  "notes": "Ahead/behind is back (green up, red down, with the time). Tighter prompter spacing, the first line starts below a smaller clock, Edit opens where you are reading, and Helvetica sits straight on Windows.",
+  "version": "1.6.0",
+  "url": "https://github.com/composrr/glidecue-releases/releases/download/v1.6.0/GlideCue-Setup-1.6.0.exe",
+  "urlMacos": "https://github.com/composrr/glidecue-releases/releases/download/v1.6.0/GlideCue-1.6.0.dmg",
+  "notes": "New Slides mode: switch any script between Prompter and Slides, step with the arrow keys, and edit right on the slide. Prompter mode works as before.",
   "mandatory": false
 }
