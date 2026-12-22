@@ -1,7 +1,7 @@
 {
-  "version": "1.9.0",
-  "url": "https://github.com/composrr/glidecue-releases/releases/download/v1.9.0/GlideCue-Setup-1.9.0.exe",
-  "urlMacos": "https://github.com/composrr/glidecue-releases/releases/download/v1.9.0/GlideCue-1.9.0.dmg",
-  "notes": "A Stream Deck on the same computer can now run GlideCue, even when another app is in front.",
+  "version": "1.10.0",
+  "url": "https://github.com/composrr/glidecue-releases/releases/download/v1.10.0/GlideCue-Setup-1.10.0.exe",
+  "urlMacos": "https://github.com/composrr/glidecue-releases/releases/download/v1.10.0/GlideCue-1.10.0.dmg",
+  "notes": "Slides: the screens follow while you edit, and you can grab a line by its dots to move it, put it on another slide, or delete it.",
   "mandatory": false
 }
