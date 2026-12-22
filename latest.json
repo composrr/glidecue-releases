@@ -1,7 +1,7 @@
 {
-  "version": "1.6.0",
-  "url": "https://github.com/composrr/glidecue-releases/releases/download/v1.6.0/GlideCue-Setup-1.6.0.exe",
-  "urlMacos": "https://github.com/composrr/glidecue-releases/releases/download/v1.6.0/GlideCue-1.6.0.dmg",
-  "notes": "New Slides mode: switch any script between Prompter and Slides, step with the arrow keys, and edit right on the slide. Prompter mode works as before.",
+  "version": "1.7.0",
+  "url": "https://github.com/composrr/glidecue-releases/releases/download/v1.7.0/GlideCue-Setup-1.7.0.exe",
+  "urlMacos": "https://github.com/composrr/glidecue-releases/releases/download/v1.7.0/GlideCue-1.7.0.dmg",
+  "notes": "Drag a Word, PDF or text file onto GlideCue and it goes into the script you have open. The library now shows the date every script was made.",
   "mandatory": false
 }
