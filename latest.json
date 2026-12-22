@@ -1,7 +1,7 @@
 {
-  "version": "1.8.0",
-  "url": "https://github.com/composrr/glidecue-releases/releases/download/v1.8.0/GlideCue-Setup-1.8.0.exe",
-  "urlMacos": "https://github.com/composrr/glidecue-releases/releases/download/v1.8.0/GlideCue-1.8.0.dmg",
-  "notes": "Each script opens in the mode you last left it in, Prompter or Slides. GlideCue no longer asks for your name when you are signed in.",
+  "version": "1.9.0",
+  "url": "https://github.com/composrr/glidecue-releases/releases/download/v1.9.0/GlideCue-Setup-1.9.0.exe",
+  "urlMacos": "https://github.com/composrr/glidecue-releases/releases/download/v1.9.0/GlideCue-1.9.0.dmg",
+  "notes": "A Stream Deck on the same computer can now run GlideCue, even when another app is in front.",
   "mandatory": false
 }
